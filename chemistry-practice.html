@@ -1,12 +1,21 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A five-unit chemistry practice test with scoring and worked answers."><title>Chemistry Semester 1 Practice Test | chs-29</title>
 <style>
-:root{--paper:#efe7d4;--card:#fbf6e9;--ink:#17140f;--muted:#524a3e;--blue:#324d62;--red:#a33424;--green:#295344;--line:#948673}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font:1.05rem/1.6 Georgia,serif}.wrap{max-width:820px;margin:auto;padding:24px 20px 60px}.eyebrow,.tag,.meta,.kicker,.score{font:700 .77rem/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em}.eyebrow{display:flex;justify-content:space-between;gap:12px;padding-bottom:10px;border-bottom:3px solid var(--ink)}a{color:var(--blue);text-underline-offset:.19em}h1{font-size:clamp(2.35rem,8vw,4.25rem);line-height:.97;letter-spacing:-.05em;margin:.48em 0 .27em}h2{font-size:clamp(1.6rem,6vw,2.15rem);line-height:1.1;margin:0}p{margin:0 0 .8em}.kicker{color:var(--red);margin-top:1.2rem}.lead{max-width:56ch}.meta{color:var(--muted);margin-bottom:21px}nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 26px}nav a{font:700 .86rem/1.25 system-ui,sans-serif;border:1px solid var(--line);background:var(--card);padding:10px 12px;min-height:44px;border-radius:5px;display:inline-flex;align-items:center;text-decoration:none}.head{display:flex;align-items:baseline;gap:13px;border-block:2px solid var(--ink);padding:12px 0;margin:30px 0 14px}.tag{color:var(--red)}fieldset,.written{min-width:0;border:1px solid var(--line);border-radius:6px;padding:10px 14px 14px;margin:0 0 16px;background:var(--card)}legend{font-weight:700;font-size:1.05rem;max-width:100%;padding:0 8px}.opt{display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:8px 10px;border-radius:4px;font:1rem/1.4 system-ui,sans-serif}.opt:hover,.opt:has(input:checked){background:#eae1cd}.opt input{margin:4px 0 0;flex-shrink:0;accent-color:var(--blue);width:17px;height:17px}.letter{font-weight:700;color:var(--blue)}button{font:700 .95rem system-ui,sans-serif;min-height:44px;cursor:pointer;padding:10px 15px;border-radius:5px;border:1px solid var(--ink);color:var(--ink);background:var(--card)}button.primary{color:#fff;background:var(--blue);border-color:var(--blue)}:focus-visible{outline:3px solid var(--blue);outline-offset:3px}textarea{width:100%;min-height:96px;resize:vertical;font:1rem/1.45 system-ui,sans-serif;color:var(--ink);padding:10px;margin-top:6px;background:white;border:1px solid var(--line);border-radius:4px}.model-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:5px 0 12px}.model{background:white;border:1px solid var(--line);border-radius:4px;text-align:center;padding:3px;min-width:0}.model svg{display:block;margin:auto;width:100%;max-width:90px;height:auto}.model b{font:.85rem ui-monospace,monospace}.measure{display:block;height:148px;margin:0 auto 8px}.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}.results{margin-top:20px;padding:16px;background:var(--card);border:2px solid var(--blue);border-radius:6px}.results h2{margin-bottom:9px}.results li{margin-bottom:8px}.results h3{margin-bottom:4px}.correct{color:var(--green)}.missed{color:var(--red)}.foot{margin-top:34px;border-top:2px solid var(--ink);padding-top:10px;color:var(--muted);font:.9rem system-ui,sans-serif}.written label{display:block;font-weight:700}.written small{color:var(--muted);font: .88rem system-ui,sans-serif}summary{cursor:pointer;padding:8px 0}.score{color:var(--blue)}[hidden]{display:none!important}@media(max-width:460px){.model-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.wrap{padding-inline:14px}}@media print{nav,.actions,.eyebrow a,.results{display:none!important}fieldset,.written{break-inside:avoid}body{background:white}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style></head><body><main class="wrap">
-<header><div class="eyebrow"><a href="./">← chs-29 study guides</a><span>Chemistry</span></div><p class="kicker">Semester 1 / Self-check</p><h1>Chemistry practice test</h1><p class="lead">Try each unit without notes. When you’re ready, check your score and read the worked answers. Written responses are for self-check.</p><p class="meta" id="meta"></p></header>
-<nav id="toc" aria-label="Jump to a unit"></nav><noscript>This practice test needs JavaScript to show the questions and score your answers.</noscript>
-<form id="quiz"><div id="units"></div><div class="actions"><button type="submit" class="primary">Check my answers</button><button type="button" id="restart">Start over</button><span id="progress" class="score"></span></div></form>
-<section class="results" id="results" aria-labelledby="result-title" hidden><h2 id="result-title" tabindex="-1">Your results</h2><p id="total" class="score" aria-live="polite"></p><p>Unanswered multiple-choice questions count as missed. Compare your written responses with the models below.</p><div id="key"></div></section>
+:root{--paper:#efe7d4;--surface:#fbf8f1;--white:#fffdf8;--ink:#29212d;--muted:#605761;--accent:#6d3671;--accent-deep:#55255b;--accent-tint:#f3e8f3;--edge:#d7cbbf;--good:#23604c;--bad:#8c382b;--bar-height:112px;--width:780px}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background-color:var(--paper);font:16px/1.55 system-ui,sans-serif}body:has(#inline:checked){--width:1160px}a{color:var(--accent-deep);text-underline-offset:.25em}button,input,textarea{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}input[type=radio],input[type=checkbox]{accent-color:var(--accent)}[hidden]{display:none!important}.shell{width:min(100% - 48px,var(--width));margin-inline:auto}.top{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--edge)}.mast{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:13px}.title{margin:0;font-size:1.07rem;letter-spacing:-.015em}.home{font-size:.84rem;font-weight:650}.tabs{display:flex;gap:4px 11px;flex-wrap:wrap;margin-top:7px}.tab{display:flex;gap:5px;align-items:center;justify-content:center;border:0;border-bottom:3px solid transparent;background:transparent;font-size:.91rem;font-weight:650;padding:8px 6px 7px;min-height:44px}.tab[aria-selected=true]{color:var(--accent-deep);border-color:var(--accent)}.tab:hover{color:var(--accent-deep);background:var(--accent-tint)}.tab-count{font-size:.72rem;color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
+main{padding:24px 0 50px}.paper{background:var(--surface);border:1px solid var(--edge);border-radius:12px;padding:clamp(16px,3.4vw,32px)}.unit h2,.results h2{font-size:clamp(1.55rem,4vw,2rem);line-height:1.13;letter-spacing:-.035em;margin:0 0 8px}.unit p{margin:0}.meta,.hint,.foot{color:var(--muted);font-size:.89rem}.head{padding-bottom:17px}.rule{height:1px;background:var(--edge);margin:0 0 14px}.tools{display:flex;justify-content:space-between;gap:10px 16px;align-items:flex-start;flex-wrap:wrap;padding:6px 0 12px}.flags{display:flex;align-items:center;gap:2px 14px;flex-wrap:wrap}.switch{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:.88rem;font-weight:650;cursor:pointer}.switch input{appearance:none;width:35px;height:20px;margin:0;border:1px solid #796e7a;border-radius:12px;background:#e3dbdf;position:relative;cursor:pointer;flex:none}.switch input::before{content:"";position:absolute;left:2px;top:2px;width:14px;height:14px;border-radius:50%;background:#fff;border:1px solid #796e7a}.switch input:checked{background:var(--accent);border-color:var(--accent)}.switch input:checked::before{transform:translateX(15px);border-color:transparent}.score{font-size:.85rem;font-weight:650;color:var(--accent-deep);min-height:25px;padding-top:9px;font-variant-numeric:tabular-nums}.jumper{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}.jump{min-width:44px;min-height:44px;border-radius:5px;border:1px solid var(--edge);background:var(--white);font-size:.85rem}.jump:hover,.jump.marked{background:var(--accent-tint);border-color:var(--accent);color:var(--accent-deep)}.jump.good{background:#e5f2ea;color:var(--good);border-color:var(--good)}.jump.bad{background:#f8e9e5;color:var(--bad);border-color:var(--bad)}
+.question,.written{border-bottom:1px solid var(--edge);padding:16px 0 22px;scroll-margin-top:calc(var(--bar-height) + 12px)}.question:focus{outline:0}.question:focus .qnum{outline:2px solid var(--accent);outline-offset:4px;border-radius:2px}.qnum{display:inline-block;color:var(--accent-deep);font-size:.84rem;font-weight:750;letter-spacing:.01em;margin-bottom:7px}.question-grid{display:grid;gap:12px}.prompt,.choices{min-width:0}.prompt p{font-weight:620;overflow-wrap:anywhere}.choices{display:grid;gap:6px}.opt{display:flex;align-items:flex-start;gap:9px;padding:10px 11px;border:1px solid var(--edge);border-radius:6px;min-height:44px;background:var(--white);cursor:pointer;font-size:.95rem}.opt:hover,.opt:has(input:checked){background:var(--accent-tint);border-color:#ad82af}.opt input{flex:none;margin:4px 0 0;width:16px;height:16px}.opt:has(input:focus-visible){outline:2px solid var(--accent);outline-offset:2px}.letter{color:var(--accent-deep);font-size:.91rem;font-weight:750}.feedback{color:var(--muted);font-size:.89rem;background:var(--white);border-left:3px solid var(--edge);border-radius:3px;padding:8px 11px}.feedback.correct{border-color:var(--good)}.feedback.missed{border-color:var(--bad)}.feedback strong{color:inherit}.model-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:12px 0 3px}.model{background:#fff;border:1px solid var(--edge);border-radius:5px;text-align:center;padding:4px;min-width:0}.model svg{display:block;margin:auto;width:100%;max-width:85px;height:auto}.model b{font-size:.8rem}.measure{display:block;height:148px;margin:8px auto 0}.written{border-bottom:0;padding-bottom:3px}.written label{display:block;font-weight:650}.written textarea{display:block;width:100%;min-height:100px;resize:vertical;margin:8px 0;padding:9px;color:var(--ink);background:var(--white);border:1px solid #a99ba7;border-radius:6px}.written .hint{display:block}.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:19px;padding-top:15px;border-top:1px solid var(--edge)}.actions button{border:1px solid #a99ba7;border-radius:6px;min-height:44px;padding:8px 13px;background:var(--white);font-weight:650;font-size:.89rem}.actions .primary{color:#fff;background:var(--accent);border-color:var(--accent)}.actions .primary:hover{background:var(--accent-deep)}.results{margin-top:16px;scroll-margin-top:calc(var(--bar-height) + 12px)}.results h3{margin-bottom:4px}.results li{margin-bottom:7px}.results .score{font-size:1rem}.correct{color:var(--good)}.missed{color:var(--bad)}summary{cursor:pointer;min-height:44px;padding:9px 0;color:var(--accent-deep);font-weight:650}.foot{padding:14px 2px 0}.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(min-width:740px){body:has(#inline:checked) .question-grid{grid-template-columns:1fr 1fr;column-gap:30px;align-items:start}body:has(#inline:checked) .feedback{grid-column:2}}
+@media(max-width:739px){.inline-switch,.inline-hint{display:none}.tools{justify-content:space-between}.shell{width:calc(100% - 24px)}main{padding-top:14px}.tabs{gap:0 4px}.tab{font-size:.81rem;padding-inline:5px}}
+@media(max-width:360px){.model-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.top{position:static}.tabs,.home,.tools,.jumper,.actions,.results,.feedback{display:none!important}.shell{width:100%}.paper{border:0;padding:0}.unit[hidden]{display:block!important}.question,.written{break-inside:avoid}.unit+.unit{margin-top:25px}body{background:#fff!important}}
+
+body{background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http%3A//www.w3.org/2000/svg'%20width='160'%20height='160'%3E%3Cg%20fill='none'%20stroke='%2317140f'%20stroke-opacity='.07'%20stroke-width='1.5'%3E%3Cpath%20d='M30%2020h50v35h-20v40'/%3E%3Cpath%20d='M110%2030v30h30v45'/%3E%3Cpath%20d='M15%20120h45v-25'/%3E%3Cpath%20d='M60%200v25'/%3E%3Cpath%20d='M60%20160v-20'/%3E%3Cpath%20d='M0%2090h25'/%3E%3Cpath%20d='M160%2090h-30v25h15'/%3E%3C/g%3E%3Cg%20fill='%2317140f'%20fill-opacity='.1'%3E%3Ccircle%20cx='30'%20cy='20'%20r='2.5'/%3E%3Ccircle%20cx='60'%20cy='95'%20r='2.5'/%3E%3Ccircle%20cx='110'%20cy='30'%20r='2.5'/%3E%3Ccircle%20cx='140'%20cy='105'%20r='2.5'/%3E%3Ccircle%20cx='15'%20cy='120'%20r='2.5'/%3E%3Ccircle%20cx='60'%20cy='25'%20r='2.5'/%3E%3Ccircle%20cx='60'%20cy='140'%20r='2.5'/%3E%3Ccircle%20cx='25'%20cy='90'%20r='2.5'/%3E%3Ccircle%20cx='145'%20cy='115'%20r='2.5'/%3E%3C/g%3E%3C/svg%3E");background-size:auto}
+</style></head><body>
+<header class="top" id="top"><div class="shell"><div class="mast"><h1 class="title">Chemistry practice test</h1><a class="home" href="./" aria-label="chs-29 study guides">Study guides</a></div><nav class="tabs" id="toc" role="tablist" aria-label="Chemistry units"></nav></div></header>
+<main class="shell"><noscript>This practice test needs JavaScript to show the questions and score your answers.</noscript>
+<form id="quiz" class="paper" autocomplete="off"><div id="units"></div><div class="actions"><button type="submit" class="primary">Check my answers</button><button type="button" id="restart">Start over</button><span id="progress" class="score" aria-live="polite"></span></div></form>
+<section class="results paper" id="results" aria-labelledby="result-title" hidden><h2 id="result-title" tabindex="-1">Your results</h2><p id="total" class="score" aria-live="polite"></p><p>Unanswered multiple-choice questions count as missed. Compare your written responses with the models below.</p><div id="key"></div></section>
 <footer class="foot">Independent practice. Nothing is sent or saved, and your score does not go to Canvas.</footer></main>
 <script>
 const units = [
@@ -71,30 +80,91 @@ const figure = (type) => {
  for(let n=8;n<=24;n++){const y=48+(20-n)*5;pic.append(svg('line',{x1:n%5===0?62:72,y1:y,x2:89,y2:y,stroke:'#22332e','stroke-width':'1.2'}));if(n===10||n===20){const text=svg('text',{x:94,y:y+4,'font-size':11,fill:'#22332e'});text.textContent=n;pic.append(text);}}
  const marker=svg('text',{x:91,y:24,'font-size':10,fill:'#22332e'});marker.textContent='mL';pic.append(marker);return pic;
 };
-const makeUnit=(u,index)=>{
- const [name,questions,prompt]=u, id=`unit-${index+1}`;
- const section=node('section');section.id=id;
- const head=node('div',null,'head');head.append(node('span',`Unit ${index+1}`,'tag'),node('h2',name));section.append(head);
- questions.forEach(([stem,choices,answer,reason,diagram],q)=>{
-  const group=node('fieldset');group.append(node('legend',`${q+1}. ${stem}`));if(diagram)group.append(figure(diagram));
-  choices.forEach((choice,j)=>{const label=node('label',null,'opt'), input=node('input');input.type='radio';input.name=`u${index}q${q}`;input.value=j;label.append(input,node('span',labels[j]+'.','letter'),node('span',choice));group.append(label)});section.append(group);
- });
- const written=node('div',null,'written');const label=node('label',`Written response: ${prompt}`);label.htmlFor=`written-${index}`;const textarea=node('textarea');textarea.id=label.htmlFor;textarea.placeholder='Type your answer here, or use paper.';written.append(label,textarea,node('small','Compare with the model answer after checking.'));section.append(written);byId('units').append(section);
- const jump=node('a',name);jump.href='#'+id;byId('toc').append(jump);
+const count=units.reduce((sum,u)=>sum+u[1].length,0), ui=[];
+let active=0;
+const form=byId('quiz'),result=byId('results');
+const feedbackOn=()=>Boolean(ui[0]?.instant.checked);
+const makeSwitch=(text,id,cl,checked=false)=>{
+ const label=node('label',null,`switch ${cl}`),input=node('input');
+ input.id=id;input.type='checkbox';input.defaultChecked=checked;input.setAttribute('role','switch');
+ label.append(input,node('span',text));return [label,input];
 };
-const count=units.reduce((sum,u)=>sum+u[1].length,0);units.forEach(makeUnit);
-byId('meta').textContent=`${units.length} units · ${count} multiple-choice questions · ${units.length} written responses`;
-const progress=()=>{byId('progress').textContent=`${byId('quiz').querySelectorAll('input:checked').length} / ${count} marked`;};progress();
-byId('quiz').addEventListener('change', e=>{progress();if(e.target.type==='radio')byId('results').hidden=true;});
-byId('quiz').addEventListener('submit', e=>{
- e.preventDefault();const data=new FormData(e.currentTarget);let correct=0, unanswered=0;const key=byId('key');key.replaceChildren();
+const makeUnit=(u,index)=>{
+ const [name,questions,prompt]=u,id=`unit-${index+1}`;
+ const section=node('section',null,'unit');section.id=id;section.setAttribute('role','tabpanel');section.setAttribute('aria-labelledby',`tab-${id}`);section.hidden=index!==0;
+ const head=node('div',null,'head'), title=node('h2',`Unit ${index+1}: ${name}`);
+ head.append(title,node('p',`${questions.length} multiple-choice questions and 1 written response`,'meta'));
+ const tools=node('div',null,'tools'), controls=node('div'),flags=node('div',null,'flags');
+ const [inlineLabel,inline]=makeSwitch('Inline question view',index===0?'inline':`inline-${index}`,'inline-switch',true);
+ const [instantLabel,instant]=makeSwitch('Instant feedback',`instant-${index}`,'instant-switch');
+ const score=node('div',null,'score');score.setAttribute('aria-live','polite');
+ flags.append(inlineLabel,instantLabel);controls.append(flags,node('p','Inline view keeps the prompt and choices side by side.','hint inline-hint'));tools.append(controls,score);
+ const jumps=node('div',null,'jumper');jumps.setAttribute('role','group');jumps.setAttribute('aria-label','Jump to a question');
+ section.append(head,tools,node('div',null,'rule'),jumps);
+ const qNodes=[];
+ questions.forEach(([stem,choices,answer,reason,diagram],q)=>{
+  const key=`u${index}q${q}`;
+  const article=node('article',null,'question');article.tabIndex=-1;
+  const num=node('span',`Question ${q+1}`,'qnum'),grid=node('div',null,'question-grid'),left=node('div',null,'prompt'),question=node('p',stem), options=node('div',null,'choices'),feedback=node('p',null,'feedback');
+  question.id=`stem-${key}`;left.append(question);if(diagram)left.append(figure(diagram));
+  options.setAttribute('role','radiogroup');options.setAttribute('aria-labelledby',question.id);
+  const radios=choices.map((choice,j)=>{const label=node('label',null,'opt'),input=node('input');input.type='radio';input.name=key;input.value=j;label.append(input,node('span',`${labels[j]}.`,'letter'),node('span',choice));options.append(label);return input});
+  feedback.hidden=true;feedback.setAttribute('aria-live','polite');grid.append(left,options,feedback);article.append(num,grid);section.append(article);
+  const jump=node('button',q+1,'jump');jump.type='button';jump.setAttribute('aria-label',`Question ${q+1}`);jump.addEventListener('click',()=>{article.focus({preventScroll:true});article.scrollIntoView({block:'start'})});jumps.append(jump);
+  qNodes.push({radios,jump,feedback});
+ });
+ const written=node('div',null,'written'),label=node('label',prompt),textarea=node('textarea');
+ label.htmlFor=`written-${index}`;textarea.id=label.htmlFor;textarea.placeholder='Type your answer here, or use paper.';
+ written.append(node('span','Written response','qnum'),label,textarea,node('small','Compare with the model answer after checking.','hint'));section.append(written);byId('units').append(section);
+ const tab=node('button',null,'tab'),badge=node('span',`0/${questions.length}`,'tab-count');tab.id=`tab-${id}`;tab.type='button';tab.setAttribute('role','tab');tab.setAttribute('aria-controls',id);
+ tab.append(node('span',name),badge);tab.addEventListener('click',()=>select(index));byId('toc').append(tab);
+ ui.push({section,tab,badge,score,inline,instant,qNodes});
+ inline.addEventListener('change',()=>{ui.forEach(v=>{v.inline.checked=inline.checked})});
+ instant.addEventListener('change',()=>{ui.forEach(v=>{v.instant.checked=instant.checked});progress()});
+};
+function select(index, scroll=true){
+ active=index;ui.forEach((v,i)=>{v.section.hidden=i!==index;v.tab.setAttribute('aria-selected',String(i===index));v.tab.tabIndex=i===index?0:-1});
+ if(scroll)window.scrollTo(0,0);
+}
+units.forEach(makeUnit);
+select(0,false);
+const bar=byId('top');new ResizeObserver(()=>document.documentElement.style.setProperty('--bar-height',`${bar.offsetHeight}px`)).observe(bar);
+byId('toc').addEventListener('keydown',e=>{
+ const shift={ArrowRight:1,ArrowLeft:-1}[e.key];if(shift==null&&e.key!=='Home'&&e.key!=='End')return;e.preventDefault();
+ const next=e.key==='Home'?0:e.key==='End'?ui.length-1:(active+shift+ui.length)%ui.length;select(next);ui[next].tab.focus();
+});
+function progress(){
+ let total=0;const instant=feedbackOn();
+ ui.forEach((v,u)=>{
+  let marked=0,correct=0;
+  v.qNodes.forEach(({radios,jump,feedback},q)=>{
+   const [,choices,answer,reason]=units[u][1][q],pick=radios.findIndex(r=>r.checked),picked=pick>=0,right=pick===answer;
+   if(picked)marked++;if(right)correct++;
+   jump.className=`jump${!picked?'':instant?(right?' good':' bad'):' marked'}`;
+   jump.setAttribute('aria-label',`Question ${q+1}${picked?(instant?(right?', correct':', incorrect'):', answered'):''}`);
+   feedback.hidden=!(picked&&instant);
+   if(!feedback.hidden){feedback.className=`feedback ${right?'correct':'missed'}`;feedback.replaceChildren(node('strong',right?'Correct. ':'Incorrect. '),document.createTextNode(`${right?'':`${labels[answer]}. ${choices[answer]}. `}${reason}`));}
+   else feedback.replaceChildren();
+  });
+  total+=marked;v.badge.textContent=`${marked}/${v.qNodes.length}`;v.score.textContent=instant?`${correct} correct of ${marked} answered`:`${marked} of ${v.qNodes.length} answered`;
+ });
+ byId('progress').textContent=`${total} / ${count} answered across all units`;
+}
+progress();
+form.addEventListener('change',e=>{if(e.target.type==='radio'){progress();result.hidden=true}});
+form.addEventListener('submit',e=>{
+ e.preventDefault();const data=new FormData(form);let correct=0,unanswered=0;const key=byId('key');key.replaceChildren();
  units.forEach(([name,questions,prompt,model],u)=>{
-  const group=node('section');const list=node('ol');let unitScore=0;
-  questions.forEach(([stem,choices,answer,reason],q)=>{const pick=data.get(`u${u}q${q}`),right=pick!==null&&Number(pick)===answer;if(right){correct++;unitScore++;}if(pick===null)unanswered++;
-   const li=node('li');const status=right?'Correct':pick===null?'Unanswered':`Your answer: ${labels[Number(pick)]}`;li.append(node('strong',`${status}. `,right?'correct':'missed'),document.createTextNode(`${labels[answer]}. ${choices[answer]} ${reason}`));list.append(li);
+  const group=node('section'),list=node('ol');let unitScore=0;
+  questions.forEach(([stem,choices,answer,reason],q)=>{const pick=data.get(`u${u}q${q}`),right=pick!==null&&Number(pick)===answer;if(right){correct++;unitScore++}if(pick===null)unanswered++;
+   const li=node('li'),status=right?'Correct':pick===null?'Unanswered':`Your answer: ${labels[Number(pick)]}`;li.append(node('strong',`${status}. `,right?'correct':'missed'),document.createTextNode(`${labels[answer]}. ${choices[answer]} ${reason}`));list.append(li);
   });
   const detail=node('details');detail.append(node('summary','Written-response model answer'),node('p',model));group.append(node('h3',`${name}: ${unitScore} / ${questions.length}`),list,detail);key.append(group);
- });byId('total').textContent=`${correct} / ${count} correct · ${unanswered} unanswered`;byId('results').hidden=false;byId('result-title').focus();
+ });
+ byId('total').textContent=`${correct} / ${count} correct · ${unanswered} unanswered`;result.hidden=false;byId('result-title').focus({preventScroll:true});result.scrollIntoView({block:'start'});
 });
-byId('restart').addEventListener('click',()=>{if(byId('quiz').querySelector('input:checked')||Array.from(byId('quiz').querySelectorAll('textarea')).some(i=>i.value.trim())){if(!window.confirm('Clear all your answers and start over?'))return;}byId('quiz').reset();byId('results').hidden=true;byId('key').replaceChildren();progress();document.querySelector('nav a').focus();});
+byId('restart').addEventListener('click',()=>{
+ if(form.querySelector('input[type=radio]:checked')||[...form.querySelectorAll('textarea')].some(i=>i.value.trim())){if(!window.confirm('Clear all your answers and start over?'))return}
+ const inline=ui[0].inline.checked,instant=feedbackOn();form.reset();ui.forEach(v=>{v.inline.checked=inline;v.instant.checked=instant});result.hidden=true;byId('key').replaceChildren();progress();select(0);ui[0].tab.focus();
+});
 </script></body></html>
